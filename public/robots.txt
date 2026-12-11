@@ -1,13 +1,14 @@
 # Vilka robotar som får läsa sajten.
 # Beslut (nov 2026): sökmotorer och AI-sökrobotar släpps in,
 # robotar som samlar text för att träna AI-modeller stoppas.
+# Undantag (dec 2026): Google-Extended släpps in så att Gemini kan läsa
+# sajten. Det betyder att Google också får träna på texterna.
 # Listan bör ses över ungefär varje halvår, eftersom nya robotar tillkommer.
 
 # Robotar som tränar AI-modeller: stoppas
 User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: anthropic-ai
-User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: CCBot
 User-agent: Meta-ExternalAgent
@@ -19,7 +20,7 @@ User-agent: img2dataset
 Disallow: /
 
 # Alla andra, till exempel Googlebot, Bingbot, OAI-SearchBot,
-# ChatGPT-User, PerplexityBot och Claude-SearchBot: släpps in
+# ChatGPT-User, PerplexityBot, Claude-SearchBot och Google-Extended: släpps in
 User-agent: *
 Allow: /
 
